@@ -1,0 +1,18 @@
+--- LDST Assignment Execution (Neha - 2501730466) ---
+
+[Task 1: Dynamic Array]
+--- Resizing: Capacity doubled from 2 to 4 ---
+--- Resizing: Capacity doubled from 4 to 8 ---
+--- Resizing: Capacity doubled from 8 to 16 ---
+Array after appends: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+Array after 3 pops: [1, 2, 3, 4, 5, 6, 7, 8]
+
+[Task 2: Linked Lists]
+3 -> 3
+15 <-> 20
+
+[Task 4: Parentheses Checker]
+'([])' -> Balanced
+'([)]' -> Not balanced
+'(((' -> Not balanced
+'' -> Balanced
